@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Brand palette extracted from Yamala Beauty Salon's Maps branding & interior */
+  --color-emerald-brand: #0E4D3A;
+  --color-emerald-deep: #093628;
+  --color-navy-laser: #131B2E;
+  --color-rose-lotus: #C94A74;
+  --color-blush-soft: #F9E8EE;
+  --color-gold-script: #C7963B;
+  --color-ivory-bg: #FCF9F4;
+  --color-cream-surface: #F5EFE6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up-delay {
+  animation: fadeUp 0.7s 0.12s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
